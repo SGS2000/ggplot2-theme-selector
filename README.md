@@ -28,4 +28,4 @@ Luego abra la aplicación. La barra lateral tiene cuatro paneles:
 
 ## Desarrollo
 
-Construida con `shiny`, `shinyWidgets` y `shinyjs`. Las fuentes de texto se manejan con `showtext`, las descripciones de las funciones se extraen con `sofun` y las citas APA se generan con `tfse`.
+Construida con [`shiny`](https://cran.r-project.org/package=shiny), [`shinyWidgets`](https://cran.r-project.org/package=shinyWidgets) y [`shinyjs`](https://cran.r-project.org/package=shinyjs). Las fuentes de texto se manejan con [`showtext`](https://cran.r-project.org/package=showtext), las descripciones de las funciones se extraen con [`sofun`](https://github.com/mrdwab/SOfun) y las citas APA se generan con [`tfse`](https://github.com/mkearney/tfse).
